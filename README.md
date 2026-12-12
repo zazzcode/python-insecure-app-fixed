@@ -57,7 +57,7 @@ This application intentionally includes the following vulnerabilities:
 
 ## Requirements
 
-- **Python 3.9+**
+- **Python 3.13** for the project environment (FastAPI requires at least 3.11)
 - **Astral uv**
 - **just**
 - **Docker**
